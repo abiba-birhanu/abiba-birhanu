@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">My Portfolio</a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <p class="welcome">Hello, Welcome to My Website</p>
+            <h1>I'm Abiba Birhanu</h1>
+            <p class="hero-desc">
+                I am a third-year Information Systems student passionate about 
+                technology, learning new skills and web development.
+            </p>
+            <div class="home-buttons">
+                <a href="#about" class="btn">About Me</a>
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="home-image">
+            <div class="profile-circle">
+                <img src="myphoto.jpg" alt="Abiba Birhanu" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="fallback-initials">AB</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-box">
+            <p>
+                My name is Abiba Birhanu. I am a third-year Information Systems student at the University of Gondar. 
+                I am interested in technology, web development, and computer applications.
+            </p>
+            <p>
+                I have basic knowledge of HTML, CSS, JavaScript, and C++. I enjoy learning new technologies 
+                and developing my programming skills through practical projects.
+            </p>
+            <p>
+                My goal is to become a skilled IT professional and use technology to solve real-world problems.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section light-section" id="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Web Page Structure</p>
+            </div>
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Web Page Styling</p>
+            </div>
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Web Interactivity</p>
+            </div>
+            <div class="skill-card">
+                <h3>C++</h3>
+                <p>Programming Fundamentals</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <div class="project-icon">01</div>
+                <h3>Personal Website</h3>
+                <p>A personal website created to introduce myself, my education, skills, and interests.</p>
+                <span>HTML · CSS · JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">02</div>
+                <h3>Web Development</h3>
+                <p>Learning and practicing website design and development using web technologies.</p>
+                <span>HTML · CSS · JavaScript</span>
+            </div>
+        </div>
+    </section>
+    <!-- Education -->
+    <section class="section light-section" id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="info-card">
+            <h3>University of Gondar</h3>
+            <p><strong>Department:</strong> Information Systems</p>
+            <p><strong>Academic Level:</strong> Third Year Student</p>
+            <p><strong>Status:</strong> Currently Studying</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-box">
+            <p>I would be happy to connect and share ideas.</p>
+            <p><strong>Email:</strong> <a href="mailto:Abibabirhanugelew2@gmail.com" class="contact-link">Abibabirhanugelew2@gmail.com</a></p>
+            <p><strong>Telegram:</strong> <a href="https://t.me/highway1221" target="_blank" rel="noopener noreferrer" class="contact-link">@highway1221</a></p>
+            <p><strong>University:</strong> University of Gondar</p>
+            <p><strong>Field:</strong> Information Systems</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Abiba Birhanu. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
